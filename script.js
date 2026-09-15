@@ -18,6 +18,11 @@ function dragElement(element) {
 
   function dragMouseDown(e) {
     e = e || window.event
+
+    if (e.target && e.target.closest(".windowCloseBtn")) {
+      return
+    }
+
     e.preventDefault()
     initialX = e.clientX
     initialY = e.clientY
@@ -45,3 +50,15 @@ function dragElement(element) {
     document.onmousemove = null
   }
 }
+
+document.body.addEventListener("click", (event) => {
+  const closeBtn = event.target.closest(".windowCloseBtn")
+
+  if (!closeBtn) return
+  
+  const parentWindow = closeBtn.closest(".window")
+
+  if (parentWindow) {
+    parentWindow.style.display = "none"
+  }
+})
