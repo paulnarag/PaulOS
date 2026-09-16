@@ -13,6 +13,10 @@ body {
     padding-inline: 10px;
 }
 
+.desktopApp.selected {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
 .windowHeader {
     display: flex;
     background-color: grey;
@@ -43,5 +47,4 @@ body {
     border-radius: 16px;
     padding: 4px;
 }
-
 

@@ -1,5 +1,7 @@
 const timeText = document.getElementById("timeText")
 
+var selectedIcon = undefined
+
 setInterval(() => {
     var currentTime = new Date().toLocaleString()
     timeText.innerText=currentTime
@@ -8,6 +10,41 @@ setInterval(() => {
 document.querySelectorAll(".window").forEach((element) => {
   dragElement(element)
 })
+
+document.querySelectorAll(".desktopApp").forEach((icon) => {
+  const appWindow = document.getElementById(icon.dataset.windowTarget)
+
+  icon.addEventListener("click", () => {
+    handleIconTap(icon, appWindow)
+  })
+})
+
+function selectIcon(element) {
+  element.classList.add("selected")
+  selectedIcon=element
+}
+
+function deselectIcon(element) {
+  element.classList.remove("selected");
+  selectedIcon = undefined
+}
+
+function openWindow(element) {
+  element.hidden = false
+}
+
+function closeWindow(element) {
+  element.hidden = true
+}
+
+function handleIconTap(element, appWindow) {
+  if (element.classList.contains("selected")) {
+    deselectIcon(element)
+    openWindow(appWindow)
+  } else {
+    selectIcon(element)
+  }
+}
 
 function dragElement(element) {
   var initialX = 0, initialY = 0, currentX = 0, currentY = 0
@@ -64,6 +101,6 @@ document.body.addEventListener("click", (event) => {
   const parentWindow = closeBtn.closest(".window")
 
   if (parentWindow) {
-    parentWindow.style.display = "none"
+    closeWindow(parentWindow)
   }
 })
