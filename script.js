@@ -5,13 +5,18 @@ setInterval(() => {
     timeText.innerText=currentTime
 }, 1000)
 
-dragElement(document.getElementById("welcomeScreen"))
+document.querySelectorAll(".window").forEach((element) => {
+  dragElement(element)
+})
 
 function dragElement(element) {
   var initialX = 0, initialY = 0, currentX = 0, currentY = 0
 
-  if (document.getElementById(element.id + "Header")) {
-    document.getElementById(element.id + "Header").onmousedown = dragMouseDown
+  const header = element.querySelector(".windowHeader")
+
+
+  if (header) {
+    header.onmousedown = dragMouseDown
   } else {
     element.onmousedown = dragMouseDown
   }

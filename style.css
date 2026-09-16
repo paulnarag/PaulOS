@@ -13,7 +13,7 @@ body {
     padding-inline: 10px;
 }
 
-#welcomeScreenHeader {
+.windowHeader {
     display: flex;
     background-color: grey;
     width: 100%;
@@ -22,7 +22,8 @@ body {
     align-items: center;
 }
 
-#welcomeScreenCloseBtn {
+
+.windowCloseBtn {
   width: 16px;
   height: 16px;
   cursor: pointer;
@@ -32,7 +33,7 @@ body {
   margin-left: 6px;
 }
 
-#welcomeScreen {
+.window{
     position: absolute;
     transform: translate(-50%, -50%);
     top: 50%;
@@ -42,3 +43,5 @@ body {
     border-radius: 16px;
     padding: 4px;
 }
+
+
