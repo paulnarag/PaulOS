@@ -2,6 +2,10 @@ const timeText = document.getElementById("timeText")
 
 var selectedIcon = undefined
 
+var biggestIndex = 1
+
+const menubar = document.getElementById("menubar")
+
 setInterval(() => {
     var currentTime = new Date().toLocaleString()
     timeText.innerText=currentTime
@@ -9,7 +13,21 @@ setInterval(() => {
 
 document.querySelectorAll(".window").forEach((element) => {
   dragElement(element)
+  addWindowTapHandling(element)
 })
+
+function addWindowTapHandling(element) {
+  element.addEventListener("mousedown", () => {
+    handleWindowTap(element)
+  })
+}
+
+function handleWindowTap(element) {
+  biggestIndex++
+  element.style.zIndex = biggestIndex
+  menubar.style.zIndex = biggestIndex + 1
+  deselectIcon(selectedIcon)
+}
 
 document.querySelectorAll(".desktopApp").forEach((icon) => {
   const appWindow = document.getElementById(icon.dataset.windowTarget)
@@ -25,12 +43,18 @@ function selectIcon(element) {
 }
 
 function deselectIcon(element) {
+  if (!element) return
+
   element.classList.remove("selected");
   selectedIcon = undefined
 }
 
 function openWindow(element) {
   element.hidden = false
+
+  biggestIndex++  // Increment biggestIndex by 1
+  element.style.zIndex = biggestIndex
+  menubar.style.zIndex = biggestIndex+1
 }
 
 function closeWindow(element) {
