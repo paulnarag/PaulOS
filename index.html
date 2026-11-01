@@ -13,30 +13,41 @@
     </div>
 
     <div id="appsContainer">
-      <div class="desktopApp" data-window-target="welcomeWindow">
+      <div class="desktopApp" data-window-target="projectsApp">
           <img src="https://static.vecteezy.com/system/resources/previews/012/866/513/non_2x/mobile-app-icon-style-vector.jpg" width="64" height="64" draggable="false">
-          <p>App name</p>
+          <p>Projects</p>
       </div>
 
-      <div class="desktopApp" data-window-target="testApp2">
+      <div class="desktopApp" data-window-target="expApp">
           <img src="./assets/studentIcon.png" width="64" height="64" draggable="false">
           <p>Experience</p>
       </div>
     </div>
 
-    <div id="welcomeWindow" class="window" hidden>
+    <div id="projectsApp" class="window" hidden>
         <div class="windowHeader">
             <div class="windowCloseBtn"></div>
         </div>
-        
-        <h1>h1 element</h1>
-        <h2>h2 element</h2>
-        <p>p element</p>
+        <div class="windowContent">
+            <div id="projectContainer">
+                <h2 class="projectTitle">InnoFest Project Showcase</h2>
+
+                <div class="projectBody">
+                    <div>
+                        <img src="http://localhost:8000/assets/projects/innofest/physicalprototype.PNG" alt="" class="projectImg">
+                    </div>
+                    <div>
+                        <p>Designed a smart stove solution for people with dementia to prevent kitchen fires. Developed a functional prototype using Arduino and various sensors to monitor stove activity and automatically shut off the stove when necessary. Created a cardboard model to demonstrate the concept at the Innofest 2025 event, where our project won 1st place in all categories.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div id="testApp2" class="window" hidden>
+    <div id="expApp" class="window" hidden>
         <div class="windowHeader">
             <div class="windowCloseBtn"></div>
+            <p>Scroll down for more</p>
         </div>
         
         <div class="windowContent">

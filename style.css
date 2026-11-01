@@ -71,6 +71,7 @@ body {
     background-color: #EEEFF0;
     overflow: hidden;
     height: 600px;
+    width: 750px;
 
     display: flex;
     flex-direction: column;
@@ -83,6 +84,12 @@ body {
 .windowContent {
     overflow-y: auto;
     flex-grow: 1;
+    min-height: 0;
+}
+
+#projectsApp {
+    height: 450px;
+    width: 650px;
 }
 
 .expCard {
@@ -144,6 +151,48 @@ body {
     color: #374151;
 }
 
+#projectContainer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.projectTitle {
+    font-size: 30px;
+    text-align: center;
+    margin: 0;
+}
+
+.projectBody {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.projectBody > div:first-child {
+    width: 250px;
+    height: 250px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.projectImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.projectBody > div:last-child {
+    flex: 1;
+    min-width: 0;
+}
 
 #appsContainer {
     display: grid;
