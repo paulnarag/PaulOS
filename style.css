@@ -151,7 +151,48 @@ body {
     color: #374151;
 }
 
-#projectContainer {
+.projectCarousel {
+  display: flex;
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+
+  scroll-marker-group: after;
+}
+
+.projectCarousel > .projectContainer {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  box-sizing: border-box;
+}
+
+.projectCarousel::scroll-marker-group {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 0;
+}
+
+.projectCarousel > .projectContainer::scroll-marker {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ccc;
+  cursor: pointer;
+}
+
+.projectCarousel > .projectContainer::scroll-marker:target-current {
+  background-color: #000;
+}
+
+.projectContainer {
     display: flex;
     flex-direction: column;
     min-height: 100%;
