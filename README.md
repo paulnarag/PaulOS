@@ -10,8 +10,6 @@ I built the first version of the welcome screen and setup the basic HTML, CSS an
 
 <img src="https://cdn.hackclub.com/01a1ecf0-be02-7de3-9354-3c8e0fc240bf/2026-09-14-welcome-screen.jpg" alt="welcome screen" width="350px">
 
-![image](https://cdn.hackclub.com/01a1ecf3-df56-7717-b9fa-71736f1aef7d/2026-11-18_12-35-38.png)
-
 ## 15 September 2026
 
 I added a menu bar with a clock and made the windows draggable and closeable. The window header became the drag handle while mouse events tracked the cursor and updated the window position.
