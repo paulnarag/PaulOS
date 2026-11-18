@@ -70,7 +70,8 @@ body {
     border-radius: 16px;
     background-color: #EEEFF0;
     overflow: hidden;
-    height: 600px;
+    height: auto;
+    max-height: 600px;
     width: 750px;
 
     display: flex;
@@ -251,4 +252,17 @@ body {
     padding: 8px;
     box-sizing: border-box;
     overflow: hidden;
+}
+
+.projectBody.aboutBody > div:first-child {
+    width: 250px;
+    height: auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.projectBody.aboutBody > div:first-child .projectImg {
+    width: 100%;
+    height: auto;
+    display: block;
 }

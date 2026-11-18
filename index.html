@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/logos/favicon.ico">
 </head>
 <body>
     <div id="menubar">
@@ -14,13 +15,18 @@
 
     <div id="appsContainer">
       <div class="desktopApp" data-window-target="projectsApp">
-          <img src="https://static.vecteezy.com/system/resources/previews/012/866/513/non_2x/mobile-app-icon-style-vector.jpg" width="64" height="64" draggable="false">
+          <img src="assets/logos/projectsIcon.png" width="64" height="64" draggable="false">
           <p>Projects</p>
       </div>
 
       <div class="desktopApp" data-window-target="expApp">
           <img src="assets/logos/studentIcon.png" width="64" height="64" draggable="false">
           <p>Experience</p>
+      </div>
+
+      <div class="desktopApp" data-window-target="aboutApp">
+          <img src="assets/logos/aboutIcon.png" width="64" height="64" draggable="false">
+          <p>About</p>
       </div>
     </div>
 
@@ -181,6 +187,26 @@
             </div>
         </div>
 
+    </div>
+
+    <div id="aboutApp" class="window" hidden>
+        <div class="windowHeader">
+            <div class="windowCloseBtn"></div>
+        </div>
+
+        <div class="windowContent">
+                <div class="projectContainer">
+                    <h2 class="projectTitle">welcome! paul here</h2>
+
+                    <div class="projectBody aboutBody">
+                        <div>
+                            <img src="https://immich.paulnarag.com/api/assets/b103d789-14f5-4b6f-af5d-efb4bf2d1ec9/thumbnail?key=j8-Ds3AcT7bcoRvaj52y76Fqo08rwmG4iN1_3QcoOMBFU8eqcWwj21NZ-XoBd37vat8&size=preview&c=phgGDQLV2FzCuKVK84yXav%2BB%2Fmv4&edited=true" alt="" class="projectImg">
+                        </div>
+                        <div>
+                            <p>hi! i’m Paul Narag, a filipino but born in Singapore and a year 3 student at SST. i’m into hardware, robotics, and building projects that make everyday life easier. i do web development, learn and teach swift through SST Inc. and Swift Accelerator Program, and explore cybersecurity through the DIS Sentinel Programme. i also love fixing things, i’ve repaired my old camera and my iphone twice. welcome to my site!</p>                        </div>
+                    </div>
+                </div>
+        </div>
     </div>
 
     <script src="script.js"></script>
