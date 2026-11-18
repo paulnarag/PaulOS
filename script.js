@@ -32,12 +32,14 @@ function handleWindowTap(element) {
 document.querySelectorAll(".desktopApp").forEach((icon) => {
   const appWindow = document.getElementById(icon.dataset.windowTarget)
 
-  icon.addEventListener("click", () => {
+  icon.addEventListener("click", (e) => {
+    e.stopPropagation()
     handleIconTap(icon, appWindow)
   })
 })
 
 function selectIcon(element) {
+  deselectIcon(selectedIcon)
   element.classList.add("selected")
   selectedIcon=element
 }
@@ -120,11 +122,12 @@ function dragElement(element) {
 document.body.addEventListener("click", (event) => {
   const closeBtn = event.target.closest(".windowCloseBtn")
 
-  if (!closeBtn) return
-  
-  const parentWindow = closeBtn.closest(".window")
-
-  if (parentWindow) {
-    closeWindow(parentWindow)
+  if (closeBtn) {
+    const parentWindow = closeBtn.closest(".window")
+    if (parentWindow) {
+      closeWindow(parentWindow)
+    }
+  } else if (!event.target.closest(".desktopApp")) {
+    deselectIcon(selectedIcon)
   }
 })
