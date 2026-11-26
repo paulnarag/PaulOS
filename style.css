@@ -6,6 +6,11 @@ body {
     grid-template-rows: auto minmax(0, 1fr);
     font-family: Arial, sans-serif;
     line-height: 1.5;
+    background-image: url(./assets/wallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 #menubar {

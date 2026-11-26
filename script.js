@@ -6,10 +6,11 @@ var biggestIndex = 1
 
 const menubar = document.getElementById("menubar")
 
-setInterval(() => {
-    var currentTime = new Date().toLocaleString()
-    timeText.innerText=currentTime
-}, 1000)
+function updateClock() {
+  timeText.innerText = new Date().toLocaleString()
+}
+updateClock()
+setInterval(updateClock, 1000)
 
 document.querySelectorAll(".window").forEach((element) => {
   dragElement(element)
