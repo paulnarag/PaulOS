@@ -7,7 +7,17 @@ var biggestIndex = 1
 const menubar = document.getElementById("menubar")
 
 function updateClock() {
-  timeText.innerText = new Date().toLocaleString()
+  const now = new Date()
+
+  const weekday = now.toLocaleDateString("en-GB", {weekday: "short"})
+  const day = now.toLocaleDateString("en-GB", {day: "numeric"})
+  const month = now.toLocaleDateString("en-GB", {month: "short"})
+  const time = now.toLocaleTimeString("en-SG", {
+    hour: "numeric",
+    minute: "2-digit"
+  }).toUpperCase()
+  
+  timeText.innerText = `${weekday} ${day} ${month} ${time}`
 }
 updateClock()
 setInterval(updateClock, 1000)

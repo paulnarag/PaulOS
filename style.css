@@ -4,13 +4,13 @@ body {
     overflow: hidden;
     display: grid;
     grid-template-rows: auto minmax(0, 1fr);
-    font-family: Arial, sans-serif;
     line-height: 1.5;
     background-image: url(./assets/wallpaper.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    font-family: "Geist";
 }
 
 #menubar {
@@ -39,6 +39,7 @@ body {
 
 .desktopApp p {
     margin: 0;
+    color: #C8C8C8;
 }
 
 .windowHeader {
