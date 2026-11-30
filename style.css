@@ -23,10 +23,13 @@ body {
 }
 
 .desktopApp.selected {
-    background-color: rgba(0, 0, 0, 0.15);
+    background: rgb(128 128 128 / 26%);
+    border: 1px solid rgb(255 255 255 / 16%);
+    border-radius: 8px;
 }
 
 .desktopApp {
+    user-select: none;
     width: 96px;
     height: 96px;
     box-sizing: border-box;
@@ -35,6 +38,7 @@ body {
     align-items: center;
     padding: 4px;
     text-align: center;
+    border: 1px solid transparent
 }
 
 .desktopApp p {
@@ -48,12 +52,15 @@ body {
     z-index: 10;
 
     display: flex;
-    background-color: transparent;
+    background: #111;
     width: 100%;
     cursor: grab;
     justify-content: flex-start;
     align-items: center;
     height: 40px;
+
+    flex-shrink: 0;
+    border-bottom: 1px solid #1d1d1d;
 }
 
 
@@ -74,7 +81,6 @@ body {
     left: 50%;
     border: solid;
     border-radius: 16px;
-    background-color: #EEEFF0;
     overflow: hidden;
     height: auto;
     max-height: 600px;
@@ -82,6 +88,15 @@ body {
 
     display: flex;
     flex-direction: column;
+
+    background: transparent;
+    color: #c8c8c8;
+    border: 1px solid #262626;
+    border-radius: 10px;
+
+    box-shadow: 
+        0 14px 40px rgb(0 0 0 / 50%),
+        0 2px 6px rgb(0 0 0 / 35%);
 }
 
 .window[hidden] {
@@ -92,6 +107,10 @@ body {
     overflow-y: auto;
     flex-grow: 1;
     min-height: 0;
+
+    background: rgb(8 8 8 / 60%);
+    backdrop-filter: blur(3px) saturate(1.5);
+    -webkit-backdrop-filter: blur(3px);
 }
 
 #projectsApp {
@@ -108,7 +127,7 @@ body {
     transition: 0.3s;
     border: 1px solid rgba(139,116,88,0.12);
     border-radius: 16px;
-    background-color: #ffff;
+    background: transparent;
     margin: 20px;
     align-items: center;
 }
@@ -125,6 +144,7 @@ body {
     padding: 2px 2px;
     display: flex;
     flex-direction: column;
+    color: #c8c8c8;
 }
 .expContainer * {margin: 0px;}
 
@@ -133,7 +153,6 @@ body {
     font-weight: bold;
     font-size: 18px;
     line-height: 1.3;
-    color: black;
 }
 
 .expContainer .expCompany {
@@ -141,21 +160,18 @@ body {
     font-weight: 400;
     font-size: 14px;
     line-height: 1.4;
-    color: #374151;
 }
 
 .expContainer .expDate {
     margin: 0 0 12px;
     font-size: 14px;
     line-height: 1.4;
-    color: #6b7280;
 }
 
 .expContainer .expDesc {
     margin: 0 0 12px;
     font-size: 14px;
     line-height: 1.6;
-    color: #374151;
 }
 
 .projectCarousel {
@@ -191,12 +207,12 @@ body {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: #ccc;
+  background-color: rgb(255 255 255 / 30%);
   cursor: pointer;
 }
 
 .projectCarousel > .projectContainer::scroll-marker:target-current {
-  background-color: #000;
+    background-color: #c8c8c8;
 }
 
 .projectContainer {
@@ -208,7 +224,7 @@ body {
 }
 
 .projectTitle {
-    font-size: 30px;
+    font-size: 28px;
     text-align: center;
     margin: 0;
 }
