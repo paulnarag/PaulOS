@@ -65,13 +65,37 @@ function deselectIcon(element) {
 function openWindow(element) {
   element.hidden = false
 
+  element.animate(
+    [
+      {scale: 0.94},
+      {scale: 1}
+    ],
+    {
+      duration: 170,
+      easing: "cubic-bezier(.2, .8, .2, 1)"
+    }
+  )
+
   biggestIndex++  // Increment biggestIndex by 1
   element.style.zIndex = biggestIndex
   menubar.style.zIndex = biggestIndex+1
 }
 
 function closeWindow(element) {
-  element.hidden = true
+  const animation = element.animate(
+    [
+      {scale: 1},
+      {scale: 0.94}
+    ],
+    {
+      duration: 140,
+      easing: "cubic-bezier(.4, 0, 1, 1)"
+    }
+  )
+
+  animation.finished.then(() => {
+    element.hidden = true
+  })
 }
 
 function handleIconTap(element, appWindow) {
