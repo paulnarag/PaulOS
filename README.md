@@ -49,3 +49,27 @@ I started the projects app as a carousell with a card for each project. The card
 I finished adding all the content for most of my projects with more projects to be added in the future. I also added clickable icons with links to the GitHub repo and Mozilla Add On (for the Chrome extensions)
 
 <img src="https://cdn.hackclub.com/01a1ecf0-c378-791e-ade0-a2011cca7d41/2026-11-17-yapgen-project.png" alt="yapgen project" width="350px">
+
+## 18 November 2026
+
+I added an about app with a short introduction, photo and its own desktop icon. I also replaced the temporary projects icon, added a favicon and adjusted the window layout so that the content for the about app fits properly. I also improved desktop app icon selection so you can only select one app at a time and clicking anywhere outside the icons deselect the currently selected icons.
+
+<img src="https://cdn.hackclub.com/01a23041-0397-7b1d-b6ca-48c6b9611fa6/paste-1796105896508.png" alt="about app" width="350px">
+
+## 26 November 2026
+
+I redesigned the desktop by adding a dark wallpaper and changing the website's font to Geist (inspired by unkernel.dev), updated the menubar clock format and changed the desktop icon text and colour to match the new background.
+
+<img src="https://cdn.hackclub.com/01a23049-30dc-7c31-ade7-f29e126c7510/paste-1796106430339.png" alt="desktop redesign" width="350px">
+
+## 30 November 2026
+
+I changed the windows from the solid white panels to dark and transparent. The windows now uses a translucent background with a backdrop blur. I also updated the carousel markers and selected icon styling to match the dark design of the desktop. I also added animations so windows open and close slowly.
+
+<img src="https://cdn.hackclub.com/01a23051-7ac9-78fd-8849-65e033af633d/paste-1796106973759.png" alt="desktop window redesign" width="350px">
+
+## 1 December 2026
+
+I expanded the Projects app by adding almost all if not all of my projects. Each project includes an image and a short description of what I built and learnt. I also added icons for the GitHub repos and live website links. I also renamed some icon files for standardising.
+
+<img src="ttps://cdn.hackclub.com/01a23756-5847-7eed-8366-9628836b81b4/paste-1796224732603.png" alt="added projects to projects app (bus stopping bell)" width="350px">
