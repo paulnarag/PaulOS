@@ -6,6 +6,10 @@ var biggestIndex = 1
 
 const menubar = document.getElementById("menubar")
 
+window.addEventListener("DOMContentLoaded", () => {
+  openWindow(document.getElementById("aboutApp"))
+})
+
 function updateClock() {
   const now = new Date()
 
