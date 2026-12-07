@@ -72,4 +72,4 @@ I changed the windows from the solid white panels to dark and transparent. The w
 
 I expanded the Projects app by adding almost all if not all of my projects. Each project includes an image and a short description of what I built and learnt. I also added icons for the GitHub repos and live website links. I also renamed some icon files for standardising.
 
-<img src="ttps://cdn.hackclub.com/01a23756-5847-7eed-8366-9628836b81b4/paste-1796224732603.png" alt="added projects to projects app (bus stopping bell)" width="350px">
+<img src="https://cdn.hackclub.com/01a23756-5847-7eed-8366-9628836b81b4/paste-1796224732603.png" alt="added projects to projects app (bus stopping bell)" width="350px">
