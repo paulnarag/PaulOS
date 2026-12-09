@@ -1,4 +1,5 @@
 body {
+    font-family: "Geist";
     margin: 0;
     height: 100vh;
     overflow: hidden;
@@ -10,7 +11,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    font-family: "Geist";
+    background-color: #17181E;
 }
 
 #menubar {
