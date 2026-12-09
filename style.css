@@ -112,6 +112,8 @@ body {
     background: rgb(8 8 8 / 60%);
     backdrop-filter: blur(3px) saturate(1.5);
     -webkit-backdrop-filter: blur(3px);
+
+    scrollbar-width: none;
 }
 
 #projectsApp {
@@ -288,4 +290,60 @@ body {
     width: 100%;
     height: auto;
     display: block;
+}
+
+@media (max-width: 700px) {
+  /* Keep windows inside the phone screen */
+  .window,
+  #projectsApp {
+    box-sizing: border-box;
+    position: fixed;
+    left: 12px !important;
+    right: 12px;
+    top: 60px !important;
+    transform: none;
+    width: calc(100% - 24px);
+    max-width: none;
+    height: auto;
+    max-height: calc(100dvh - 72px);
+  }
+  /* Allow long content to scroll vertically */
+  .windowContent {
+    overflow-y: auto;
+  }
+  /* Put the image above the text */
+  .projectBody {
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 16px;
+  }
+  /* Include the more-specific About image selector */
+  .projectBody > div:first-child,
+  .projectBody.aboutBody > div:first-child {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    aspect-ratio: 1;
+    margin-inline: auto;
+  }
+
+  .projectImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .projectTitle {
+    font-size: 22px;
+  }
+  .projectContainer {
+    padding: 16px;
+  }
+  .expCard {
+    margin: 12px;
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+  .expImg {
+    max-width: 48px;
+    height: auto;
+  }
 }
