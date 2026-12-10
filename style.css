@@ -85,7 +85,9 @@ body {
     overflow: hidden;
     height: auto;
     max-height: 600px;
-    width: 750px;
+
+    box-sizing: border-box;
+    width: min(750px, calc(100% - 24px));
 
     display: flex;
     flex-direction: column;
@@ -117,8 +119,9 @@ body {
 }
 
 #projectsApp {
-    height: 450px;
-    width: 650px;
+    height: auto;
+    width: min(650px, calc(100% - 24px));
+    max-height: min(600px, calc(100dvh - 24px));
 }
 
 .expCard {
@@ -199,10 +202,13 @@ body {
 }
 
 .projectCarousel::scroll-marker-group {
+  box-sizing: border-box;
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 8px;
-  padding: 12px 0;
+  min-height: 40px;
+  padding: 4px 0 16px;
 }
 
 .projectCarousel > .projectContainer::scroll-marker {
@@ -221,8 +227,8 @@ body {
 .projectContainer {
     display: flex;
     flex-direction: column;
-    min-height: 100%;
-    padding: 20px;
+    min-height: 0;
+    padding: 20px 20px 4px;
     box-sizing: border-box;
 }
 
@@ -259,11 +265,25 @@ body {
 .projectBody > div:last-child {
     flex: 1;
     min-width: 0;
+    text-align: center;
+}
+
+#projectsApp .projectBody p:last-child {
+    margin-bottom: 0;
 }
 
 .projectLink {
     margin-left: 8px;
     margin-right: 8px;
+}
+
+#aboutApp .windowContent {
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+#aboutApp .projectContainer {
+    padding: 0;
 }
 
 #appsContainer {
@@ -337,6 +357,9 @@ body {
   }
   .projectContainer {
     padding: 16px;
+  }
+  #projectsApp .projectContainer {
+    padding-bottom: 4px;
   }
   .expCard {
     margin: 12px;
