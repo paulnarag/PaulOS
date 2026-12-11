@@ -318,9 +318,9 @@ body {
   #projectsApp {
     box-sizing: border-box;
     position: fixed;
-    left: 12px !important;
+    left: 12px;
     right: 12px;
-    top: 60px !important;
+    top: 60px;
     transform: none;
     width: calc(100% - 24px);
     max-width: none;

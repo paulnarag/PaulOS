@@ -124,6 +124,8 @@ function dragElement(element) {
   }
 
   function dragMouseDown(e) {
+    if (e.button !== 0) return
+    
     e = e || window.event
 
     if (e.target && e.target.closest(".windowCloseBtn")) {
@@ -148,7 +150,11 @@ function dragElement(element) {
     initialX = e.clientX
     initialY = e.clientY
 
-    element.style.top = (element.offsetTop - currentY) + "px"
+    const topEdge = element.getBoundingClientRect().top
+    const limit = menubar.getBoundingClientRect().bottom
+    const movement = Math.max(-currentY, limit - topEdge)
+
+    element.style.top = (element.offsetTop + movement) + "px"
     element.style.left = (element.offsetLeft - currentX) + "px"
   }
 
@@ -169,4 +175,11 @@ document.body.addEventListener("click", (event) => {
   } else if (!event.target.closest(".desktopApp")) {
     deselectIcon(selectedIcon)
   }
+})
+
+window.addEventListener("resize", () => {
+  document.querySelectorAll(".window").forEach(window => {
+    window.style.top = ""
+    window.style.left = ""
+  })
 })
