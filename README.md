@@ -7,7 +7,8 @@ Note to reviewers: The Coral Devlog time to count may be off, as I write the dev
 AI Declaration: I used it for debugging and for helping with styling like the carousel card and responsive mobile layout. I also used it for the `data-window-target` app handling and the window dragging fixes. The project content, design and development choices are mine.
 
 Credits: [HackClub webOS Jam tutorial](https://jams.hackclub.com/batch/webOS) (base website and features)  
-[unkernel.dev](https://www.unkernel.dev) (for styling and design inspiration)
+[unkernel.dev](https://www.unkernel.dev) (for styling and design inspiration)  
+Geist font by [Vercel](https://vercel.com/font), served through [Google Fonts](https://fonts.google.com/specimen/Geist).
 
 [Try PaulOS live](https://paulnarag.com/)
 
@@ -19,6 +20,7 @@ git clone https://github.com/paulnarag/PaulOS.git
 cd PaulOS
 python3 -m http.server 8000
 ```
+Open [localhost:8000](localhost:8000) after
 
 ## Devlog
 
