@@ -1,8 +1,24 @@
-# PaulOS Devlog
+# PaulOS
 
 PaulOS is a website portfolio designed to behave like a desktop computer with apps and windows for different sections. I followed the [HackClub webOS Jam tutorial](https://jams.hackclub.com/batch/webOS) for most of the desktop behaviour but changed app content and added my own features and styling.
 
-AI declaration: minor styling and carousel card
+AI Declaration: I used it for debugging and for helping with styling like the carousel card and responsive mobile layout. I also used it for the `data-window-target` app handling and the window dragging fixes. The project content, design and development choices are mine.
+
+Credits: [HackClub webOS Jam tutorial](https://jams.hackclub.com/batch/webOS) (base website and features)  
+[unkernel.dev](https://www.unkernel.dev) (for styling and design inspiration)
+
+[Try PaulOS live](https://paulnarag.com/)
+
+## How to run
+
+PaulOS is a static website and for development, I used the Live Server VS Code extension.
+```bash
+git clone https://github.com/paulnarag/PaulOS.git
+cd PaulOS
+python3 -m http.server 8000
+```
+
+## Devlog
 
 ## 14 September 2026
 
@@ -73,3 +89,23 @@ I changed the windows from the solid white panels to dark and transparent. The w
 I expanded the Projects app by adding almost all if not all of my projects. Each project includes an image and a short description of what I built and learnt. I also added icons for the GitHub repos and live website links. I also renamed some icon files for standardising.
 
 <img src="https://cdn.hackclub.com/01a23756-5847-7eed-8366-9628836b81b4/paste-1796224732603.png" alt="added projects to projects app (bus stopping bell)" width="350px">
+
+## 9 December 2026
+
+I added a dark fallback colour behind the wallpaper so the page no longer flashes a different colour while the image loads. I also removed hard coded duration counts from the Experience app because they became inaccurate over time.
+
+<img src="https://cdn.hackclub.com/01a2679f-2eec-71f8-a227-90bca0b61b75/paste-1797034813791.png" alt="experience window with corrected dates" width="700px">
+
+I then started adapting PaulOS for phones. Windows fit inside the screen, project cards stack their image above the text and long windows can scroll vertically.
+
+## 10 December 2026
+
+I refined the mobile layout after testing the first version. I fixed window widths, spacing around project cards, carousel markers and the About window padding.
+
+<img src="https://cdn.hackclub.com/01a2679f-caf3-7295-b1cf-c64691465a17/paste-1797034853719.png" alt="projects window on a phone-sized screen" width="280px">
+
+## 11 December 2026
+
+I fixed problems with window dragging so right clicking no longer starts a drag and windows cannot be dragged behind the menu bar. I also made sure that window positions stay the same even after resizing the browser. I also cleaned up the repo to get ready for shipping.
+
+<img src="https://cdn.hackclub.com/01a267a0-e2f4-7085-a05f-ed635296b2e9/paste-1797034926184.png" alt="window below the menu bar" width="280px">
