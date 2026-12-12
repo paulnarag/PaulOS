@@ -2,6 +2,8 @@
 
 PaulOS is a website portfolio designed to behave like a desktop computer with apps and windows for different sections. I followed the [HackClub webOS Jam tutorial](https://jams.hackclub.com/batch/webOS) for most of the desktop behaviour but changed app content and added my own features and styling.
 
+Note to reviewers: The Coral Devlog time to count may be off, as I write the devlog in my README first before eventually adding it to Coral at a later point.
+
 AI Declaration: I used it for debugging and for helping with styling like the carousel card and responsive mobile layout. I also used it for the `data-window-target` app handling and the window dragging fixes. The project content, design and development choices are mine.
 
 Credits: [HackClub webOS Jam tutorial](https://jams.hackclub.com/batch/webOS) (base website and features)  
